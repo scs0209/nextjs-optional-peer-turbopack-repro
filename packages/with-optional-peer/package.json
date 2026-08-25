@@ -1,0 +1,13 @@
+{
+  "name": "with-optional-peer",
+  "version": "1.0.0",
+  "main": "index.js",
+  "peerDependencies": {
+    "foo": "^1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "foo": {
+      "optional": true
+    }
+  }
+}
